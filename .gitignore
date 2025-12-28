@@ -1,0 +1,19 @@
+### Symfony ###
+/vendor/
+/var/
+/.env.local
+/.env.local.php
+/.env.*.local
+/config/secrets/*.dev.m4b
+/config/secrets/*.test.m4b
+/public/bundles/
+/public/build/
+
+### IDE ###
+.idea/
+.vscode/
+.DS_Store
+
+### PHPUnit ###
+/phpunit.xml
+/.phpunit.result.cache
